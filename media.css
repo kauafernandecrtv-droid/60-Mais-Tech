@@ -1,0 +1,21 @@
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .cards,
+    .fotos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-texto h2 {
+        font-size: 2.2rem;
+    }
+}
